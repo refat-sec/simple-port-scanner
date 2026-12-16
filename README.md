@@ -13,6 +13,7 @@ A lightweight TCP port scanner written in Python for basic network reconnaissanc
 
 ## Usage
 1. Clone or download the repository:
+   ```bash
    git clone [https://github.com/refat-sec/simple-port-scanner.git](https://github.com/refat-sec/simple-port-scanner.git)
    cd simple-port-scanner
 
